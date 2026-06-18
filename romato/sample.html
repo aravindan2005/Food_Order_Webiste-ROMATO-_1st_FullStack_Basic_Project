@@ -1,0 +1,97 @@
+<head>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        table {
+            display: block;
+            height: 750px;
+            width: 100%;
+            background-image: url('red.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        td {
+            text-align: left;
+            font-size: 25px;
+            text-transform: capitalize;
+            padding: 15px;
+            top: 35px;
+            left: 100%;
+            position: relative;
+            color:white;
+        }
+
+        h1 {
+            left: 120px;
+            position: relative;
+        }
+
+        input {
+            height: 25px;
+            font-size: 20px;
+            background-color: rgb(160, 234, 240);
+            color:black;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="db_connect.php" method="post">
+        <table>
+            <td>
+                <h1 style="text-transform:capitalize;">place order</h1>
+            </td>
+            <tr>
+                <td>Name:</td>
+                <td><input type="text" name="customer_name" /></td>
+            </tr>
+            <tr>
+                <td>Mobile-number:</td>
+                <td><input type="number" name="mobile_number" /></td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td><input type="varchar" name="customer_address" /></td>
+            </tr>
+            <tr>
+                <td>City:</td>
+                <td><input type="text" name="customer_city" /></td>
+            </tr>
+            <tr>
+                <td>Pincode:</td>
+                <td><input type="varchar" name="customer_pincode" /></td>
+            </tr>
+            <tr>
+                <td>Today's date:</td>
+                <td><input type="date" name="odering_date" /></td>
+            </tr>
+            <tr>
+                <td>Food/Snacks:</td>
+                <td>
+                    <select name="snacks_food">
+                        <option selected>Tikka masala</option>
+                        <option>biriyani</option>
+                        <option>pizza</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Payment method:</td>
+                <td>
+                    <input type="radio" name="payment-method" value="Cash on delivery" />
+                    <lable>Cash on delivery</lable><br>
+                    <input type="radio" name="payment-method" value="Online payment" />
+                    <lable>Online payment</lable>
+                </td>
+            </tr>
+            <tr>
+                <td style="left:140%;"><input type="submit" name="submit" value="SUBMIT" /></td>
+            </tr>
+
+        </table>
+    </form>
+</body>    
